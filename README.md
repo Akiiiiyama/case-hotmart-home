@@ -25,7 +25,7 @@ A pasta [`skills/`](skills) descreve as skills criadas em cada fase: o que cada 
 |---|---|
 | [`hotmart-okr-prd-bmad`](skills/README.md#hotmart-okr-prd-bmad--fase-1) | 1 |
 | [`hotmart-home-ux-audit`](skills/README.md#hotmart-home-ux-audit--fase-2) | 2 |
-| [`hotmart-home-nav-benchmark-flow`](skills/README.md#hotmart-home-nav-benchmark-flow--fase-3-e-4) | 3 e 4 |
+| [`hotmart-home-nav-benchmark-flow`](skills/README.md#hotmart-home-nav-benchmark-flow--fases-3-e-4) | 3 e 4 |
 | [`hotmart-home-design-system`](skills/README.md#hotmart-home-design-system--fase-5) | 5 |
 
 ## Entrega final

@@ -308,7 +308,7 @@ export default function Deck() {
             {[
               ['Estratégia', 'OKRs e PRD no método BMAD', 'skills/hotmart-okr-prd-bmad--fase-1'],
               ['Diagnóstico', 'prints, reviews das lojas e heurísticas', 'skills/hotmart-home-ux-audit--fase-2'],
-              ['Fluxo', 'benchmark e fluxograma no FigJam via MCP', 'skills/hotmart-home-nav-benchmark-flow--fase-3-e-4'],
+              ['Fluxo', 'benchmark e fluxograma no FigJam via MCP', 'skills/hotmart-home-nav-benchmark-flow--fases-3-e-4'],
               ['Design system', 'tokens, componentes e homes no Figma via MCP', 'skills/hotmart-home-design-system--fase-5'],
               ['Protótipo', 'React, TypeScript e Motion, testado com Playwright', 'prototipo'],
             ].map(([t, d, path]) => (
